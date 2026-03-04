@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#pokemon-container {
+    width: 100%;
+    max-width: 900px;
+    padding: 20px;
+    text-align: center;
+}
+
+#pokemon-header {
+    font-size: 64px;
+    margin: 0 0 20px 0;
+}
+
+#pokemon-search {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#finder {
+    width: 280px;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+
+#search-btn {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+#pokemon-info {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #1c1c1c;
+    flex-wrap: wrap;
+}
+
+#pokemon-image {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+#pokemon-data {
+    text-align: left;
+    min-width: 280px;
+}
+
+#pokemon-name {
+    text-transform: capitalize;
+    margin: 0 0 10px 0;
+}
+
+#pokemon-types {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+#pokemon-type1, #pokemon-type2 {
+    text-transform: capitalize;
+}
+
+#pokemon-abilities {
+    margin: 10px 0;
+    text-transform: capitalize;
+}
+
+#pokemon-audio {
+    width: 100%;
+    max-width: 320px;
+    margin: 10px 0 15px 0;
+}
+
+#moves {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px 0 15px 0;
+}
+
+#moves select {
+    min-width: 160px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: none;
+    background: #2a2a2a;
+    color: white;
+    text-transform: capitalize;
+}
+#pokemon-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+}
+
+#pokemon-stats p {
+    margin: 4px 0;
+}
+
+#add-team-btn{
+    padding:10px 16px;
+    border-radius:6px;
+    border:none;
+    cursor:pointer;
+}
+
+#team{
+    margin-top:20px;
+    padding:15px;
+    background:#1c1c1c;
+    border-radius:10px;
+}
+
+.team-card{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:#111;
+    padding:10px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+.team-card img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    background:#0f0f0f;
+    border-radius:8px;
+}
+
+.team-card .moves{
+    font-size:14px;
+    opacity:0.9;
+    text-transform: capitalize;
+}

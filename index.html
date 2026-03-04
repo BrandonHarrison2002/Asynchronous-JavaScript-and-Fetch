@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokemon Finder</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div id="pokemon-container">
+        <h1 id="pokemon-header">Pokemon</h1>
+        <div id="pokemon-search">
+            <input id="finder" type="text" placeholder="Enter Pokemon name or ID..." />
+            <button id="search-btn">Submit</button>
+        </div>
+
+        <div id="pokemon-info">
+            <img id="pokemon-image" src="" alt="Pokemon sprite" />
+
+            <div id="pokemon-data">
+                <h2 id="pokemon-name"></h2>
+
+                <div id="pokemon-types">
+                    <span id="type-lable">Types:</span>
+                    <span id="pokemon-type1"></span>
+                    <span id="pokemon-type2"></span>
+                </div>
+                <p id="pokemon-abilities"></p>
+
+                <audio id="pokemon-audio" controls preload="none"></audio>
+
+                <div id="moves">
+                    <select id="move1"></select>
+                    <select id="move2"></select>
+                    <select id="move3"></select>
+                    <select id="move4"></select>
+                </div>
+
+                <div id="pokemon-stats">
+                    <p id="pokemon-hp"></p>
+                    <p id="pokemon-attack"></p>
+                    <p id="pokemon-defense"></p>
+                    <p id="pokemon-sa"></p>
+                    <p id="pokemon-sd"></p>
+                    <p id="pokemon-speed"></p>
+                </div>
+            </div>
+            <button id="add-team-btn">Add to Team</button>
+
+            <div id="team">
+            <h2>Team</h2>
+            <div id="team-list"></div>
+            </div>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
